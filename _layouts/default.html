@@ -5,20 +5,1412 @@
 
   <body class="{{ page.collection }}">
 
-    <a id='top'></a>
+    <!-- ======================================================================= -->
+    <!--                              HEADER START                               -->
+    <!-- ======================================================================= -->
 
-    {% include header.html %}
+    <header class="navigation">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <a href="index.html" class="logo">
+                        <svg viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                            />
+                        </svg>
+                        Book Now
+                    </a>
+                </div>
 
-    {% if page.onepage %}
-      {% assign classname = 'top-shift' %}
-    {% else %}
-      {% assign classname = '' %}
-    {% endif %}
+                <div class="col-lg-6 d-flex justify-content-end">
+                    <ul class="bdx_nav list-unstyled d-none d-lg-flex gap-4">
+                        <li class="active">
+                            <a data-text="Home" href="index.html">Home</a>
+                        </li>
 
-    <div id="main" class="{{ classname }}">
-      {{ content }}
+                        <li class="">
+                            <a data-text="About" href="about.html">About</a>
+                        </li>
+
+                        <li class="has_child">
+                            <a data-text="Works" href="#">Works</a>
+
+                            <ul class="child_menu">
+                                <li class="">
+                                    <a data-text="Works Page" href="works.html">Works Page</a>
+                                </li>
+
+                                <li class="">
+                                    <a data-text="Single Works" href="single-work.html">Single Works</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li class="has_child">
+                            <a data-text="Journal" href="#">Journal</a>
+
+                            <ul class="child_menu">
+                                <li class="">
+                                    <a data-text="Journal Page" href="blog.html">Journal Page</a>
+                                </li>
+
+                                <li class="">
+                                    <a data-text="Single Journal" href="single-blog.html">Single Journal</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <div class="mobile_menu_container d-lg-none d-flex">
+                        <button type="button" class="mobile_menu_toggle d-flex flex-column gap-1" aria-label="Toggle Menu">
+                            <span class="line line-1"></span>
+                            <span class="line line-2"></span>
+                        </button>
+                        <div class="mobile_menu"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ======================================================================= -->
+    <!--                               HEADER END                                -->
+    <!-- ======================================================================= -->
+
+    <!-- ======================================================================= -->
+    <!--                           MAIN WRAPPER START                            -->
+    <!-- ======================================================================= -->
+    <div class="main_wrapper">
+        <!-- ======================================================================= -->
+        <!--                               HERO START                                -->
+        <!-- ======================================================================= -->
+        <section class="hero position-relative overflow-hidden">
+            <div class="hero_box">
+                <div class="d-flex flex-column justify-content-between hero_inner">
+                    <div class="row justify-content-between">
+                        <div class="col-lg-6">
+                            <h2 class="hero_subtext mb-4 fw-light bdx_lines_animate">
+                                Professional Guitarist + Chameleon + Gun for Hire
+                            </h2>
+
+                            <div class="gap-4 d-flex flex-lg-nowrap flex-wrap row_animate" data-delay="0.4">
+                                <div class="d-flex align-items-center bdx_note_outer animate_col">
+                                    <span class="bdx_note"></span>
+                                    <p class="mb-0">Live performance fill-ins</p>
+                                </div>
+
+                                <div class="d-flex align-items-center bdx_note_outer animate_col">
+                                    <span class="bdx_note"></span>
+                                    <p class="mb-0">Recording sessions</p>
+                                </div>
+
+                                <div class="d-flex align-items-center bdx_note_outer animate_col">
+                                    <span class="bdx_note"></span>
+                                    <p class="mb-0">Tour support</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ORNAMENT START -->
+                        <div class="hero_ornament row_animate" data-delay="0.2">
+                            <span class="animate_col ph ph-plus"></span>
+                            <span class="animate_col ph ph-plus"></span>
+                            <span class="animate_col ph ph-plus"></span>
+                        </div>
+                        <div class="hero_ornament ornament_bottom row_animate" data-delay="0.7">
+                            <span class="animate_col ph ph-plus"></span>
+                            <span class="animate_col ph ph-plus"></span>
+                            <span class="animate_col ph ph-plus"></span>
+                        </div>
+                        <!-- ORNAMENT END -->
+
+                        <div class="col-lg-4 my-4 my-lg-0 justify-content-lg-end d-flex align-items-center">
+                            <div class="hero_small_img bdx-animate-reveal" data-delay="0.3" data-bdx-animation="swipe-right">
+                                <div class="small_video_box">
+                                    <a
+                                        href="https://www.youtube.com/watch?v=1ap0baidLVo"
+                                        class="bdx_small_btn btn_absolute bdx_video_lightbox"
+                                    >
+                                        <i class="ph ph-arrow-right"></i>
+                                        <span class="btn_container">
+                                            <span class="btn_text" data-text="Showreel">Showreel</span>
+                                        </span>
+                                        <i class="ph ph-arrow-up-right"></i>
+                                    </a>
+                                    <video src="./assets/video/5.mp4" preload="none" autoplay muted playsinline loop></video>
+                                </div>
+                                <div class="hero_small_content">
+                                    <h3>Book now</h3>
+                                    <p>Get gig support</p>
+
+                                    <svg viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                                        />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="big_hero_logo">
+                        <!-- <img
+                            class="logo_hero"
+                            data-hover="This is me"
+                            src="./assets/img/general/logo.svg"
+                            alt="Boedoxol Logo"
+                            fetchpriority="high"
+                            decoding="sync"
+                        /> -->
+                        <h1 class="title">
+                            Miles James
+                        </h1>
+                    </div>
+                </div>
+            </div>
+            <img src="./assets/img/bg/1-replaced.jpg" alt="" class="hero_bg_img" />
+        </section>
+        <!-- ======================================================================= -->
+        <!--                               HERO END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                               WORKS START                               -->
+        <!-- ======================================================================= -->
+        <section class="works pt-24 pb-4 bg_dark_secondary position-relative">
+            <div class="container-fluid">
+                <!-- TITLE START -->
+                <div class="row align-items-end mb-12">
+                    <div class="col-lg-8 d-flex flex-lg-row flex-column align-items-center gap-4">
+                        <p class="text-uppercase fs-5 mb-0 bdx_lines_animate">(portfolio)</p>
+                        <h2 class="bdx_big_title lh-1 mb-0 bdx_lines_animate" data-delay="0.3">Epic visual experiences.</h2>
+                    </div>
+                    <div class="col-lg-4 text-end overflow-hidden">
+                        <div
+                            class="d-flex justify-content-center justify-content-lg-end gap-2 bdx-animate-reveal"
+                            data-delay="1"
+                            data-bdx-animation="swipe-right"
+                        >
+                            <svg class="small_title_svg" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                                />
+                            </svg>
+                            <img src="./assets/img/bg/8.webp" alt="" class="small_title_img" />
+                        </div>
+
+                        <p class="fs-4 mb-0 mt-4 bdx_lines_animate bdx_sub" data-delay="0.6">
+                            Blending raw motion, technical precision, and bold narratives. Each project is a deliberate act of creation,
+                            designed to command attention and endure.
+                        </p>
+                    </div>
+                </div>
+                <!-- TITLE END -->
+            </div>
+
+            <div class="d-flex flex-column gap-4 px-4 works_sticky_container">
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <video
+                            class="works_img_full"
+                            src="./assets/video/2.mp4"
+                            poster="../assets/img/bg/2.webp"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                        ></video>
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/2.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/2.svg" alt="" />
+                                        </span>
+                                        Rift Media
+                                    </h3>
+                                    <p>
+                                        Martha Brody
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">November 2023</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Dynamic Dimensions</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Animation</li>
+
+                                <li class="works_cat text-uppercase">3D Motion</li>
+
+                                <li class="works_cat text-uppercase">VFX</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <img src="./assets/img/works/1.webp" class="works_img_full" alt="" decoding="async" loading="lazy" />
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/3.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/3.svg" alt="" />
+                                        </span>
+                                        Chrono Labs
+                                    </h3>
+                                    <p>
+                                        Dr. Alistair Finch
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">August 2024</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Velocity Time</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Illustration</li>
+
+                                <li class="works_cat text-uppercase">Concept Art</li>
+
+                                <li class="works_cat text-uppercase">Art Direction</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <img src="./assets/img/works/2.webp" class="works_img_full" alt="" decoding="async" loading="lazy" />
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/4.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/4.svg" alt="" />
+                                        </span>
+                                        Prism Cybernetics
+                                    </h3>
+                                    <p>
+                                        Kaelen Voss
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">January 2025</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Polarity Neon</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Art Direction</li>
+
+                                <li class="works_cat text-uppercase">Lighting & Shading</li>
+
+                                <li class="works_cat text-uppercase">Cyberpunk</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <video
+                            class="works_img_full"
+                            src="./assets/video/3.mp4"
+                            poster="../assets/img/bg/5.webp"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                        ></video>
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/5.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/5.svg" alt="" />
+                                        </span>
+                                        Aetherial Films
+                                    </h3>
+                                    <p>
+                                        Sienna Brooks
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">October 2024</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Shadows Tomorrow</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Animation</li>
+
+                                <li class="works_cat text-uppercase">Kinetic Typography</li>
+
+                                <li class="works_cat text-uppercase">Sound Design</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <img src="./assets/img/works/3.webp" class="works_img_full" alt="" decoding="async" loading="lazy" />
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/6.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/6.svg" alt="" />
+                                        </span>
+                                        Specter AI
+                                    </h3>
+                                    <p>
+                                        Renee Takahashi
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">December 2024</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Ghost Machine</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Art Direction</li>
+
+                                <li class="works_cat text-uppercase">UI/UX Motion</li>
+
+                                <li class="works_cat text-uppercase">Glitch Art</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <img src="./assets/img/works/4.webp" class="works_img_full" alt="" decoding="async" loading="lazy" />
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/7.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/7.svg" alt="" />
+                                        </span>
+                                        Cinder & Ink
+                                    </h3>
+                                    <p>
+                                        Julian Thorne
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">February 2025</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Whisper Blast</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Branding</li>
+
+                                <li class="works_cat text-uppercase">Illustration</li>
+
+                                <li class="works_cat text-uppercase">Editorial</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+
+                <!-- WORKS ITEM START -->
+                <div class="works_item">
+                    <a class="works_item_inner" href="single-work.html" data-hover="View my work">
+                        <video
+                            class="works_img_full"
+                            src="./assets/video/4.mp4"
+                            poster="../assets/img/bg/4.webp"
+                            loop
+                            muted
+                            playsinline
+                            preload="none"
+                        ></video>
+
+                        <div class="works_detail d-flex flex-lg-row flex-column">
+                            <div class="works_ava">
+                                <img src="./assets/img/ava/8.webp" alt="" />
+                                <div class="works_client_detail">
+                                    <h3>
+                                        <span class="works_client">
+                                            <img src="./assets/img/worksclient/4.svg" alt="" />
+                                        </span>
+                                        Temporal Inc.
+                                    </h3>
+                                    <p>
+                                        Helena Rostova
+                                        <span class="client_ornament"></span>
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="overflow-hidden d-flex">
+                                    <span class="works_year align-self-start">May 2025</span>
+                                </div>
+                                <h2 class="bdx_big_title bdx_works_title">Chrono Stasis</h2>
+                            </div>
+                            <div class="works_border"></div>
+                            <ul class="works_cat_list">
+                                <li class="works_cat text-uppercase">Animation</li>
+
+                                <li class="works_cat text-uppercase">Simulation</li>
+
+                                <li class="works_cat text-uppercase">3D Motion</li>
+                            </ul>
+                        </div>
+                        <div class="works_ornament">
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                            <i class="ph ph-plus"></i>
+                        </div>
+                    </a>
+                </div>
+                <!-- WORKS ITEM END -->
+            </div>
+        </section>
+        <!-- ======================================================================= -->
+        <!--                                WORKS END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                             SERVICES START                              -->
+        <!-- ======================================================================= -->
+        <div class="services py-24 bg_dark_secondary">
+            <div class="container-fluid">
+                <!-- TITLE START -->
+                <p class="text-uppercase fs-5 bdx_lines_animate">(Services)</p>
+                <h2 class="bdx_big_title lh-1 mb-4 bdx_lines_animate" data-delay="0.3">My specialties in design & motion.</h2>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <p class="fs-4 mb-lg-12 mb-4 bdx_lines_animate" data-delay="0.3">
+                            I craft compelling visual identities, engaging motion graphics, and creative digital experiences that help
+                            brands connect, communicate, and stand out.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 overflow-hidden">
+                        <div
+                            class="mb-lg-0 mb-12 d-flex justify-content-lg-end gap-2 bdx-animate-reveal"
+                            data-delay="1"
+                            data-bdx-animation="swipe-right"
+                        >
+                            <svg class="small_title_svg" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                                />
+                            </svg>
+                            <img src="./assets/img/bg/8.webp" alt="" class="small_title_img" loading="lazy" decoding="async" />
+                        </div>
+                    </div>
+                </div>
+                <!-- TITLE END -->
+
+                <!-- GRID START -->
+                <div class="sv_grid">
+                    <div class="row_span_2 col_span_2">
+                        <div class="sv_item" data-hover="Branding & Identity">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/1.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">Branding</li>
+
+                                    <li class="sv_cat">Identity</li>
+
+                                    <li class="sv_cat">Strategy</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Branding & Identity">Branding & Identity</h3>
+                                    <p class="mb-0">
+                                        I create distinctive visual identities, logos, and brand systems that communicate your story and
+                                        leave a lasting impression.
+                                    </p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="row_span_2">
+                        <div class="sv_item" data-hover="UI/UX Design">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/2.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">UI Design</li>
+
+                                    <li class="sv_cat">UX Design</li>
+
+                                    <li class="sv_cat">Research</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="UI/UX Design">UI/UX Design</h3>
+                                    <p class="mb-0">I design intuitive and engaging digital experiences that balance aesthetics.</p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="row_span_2">
+                        <div class="sv_item" data-hover="Motion Graphics">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/3.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">Motion</li>
+
+                                    <li class="sv_cat">Animation</li>
+
+                                    <li class="sv_cat">Storytelling</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Motion Graphics">Motion Graphics</h3>
+                                    <p class="mb-0">
+                                        I produce dynamic motion graphics that bring ideas to life and enhance storytelling across
+                                        digital platforms.
+                                    </p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="row_span_1">
+                        <div class="sv_item" data-hover="Social Content">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/4.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">Content</li>
+
+                                    <li class="sv_cat">Marketing</li>
+
+                                    <li class="sv_cat">Creative</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Social Content">Social Content</h3>
+                                    <p class="mb-0">
+                                        I create eye-catching visual content and campaign assets tailored for social media.
+                                    </p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="row_span_1">
+                        <div class="sv_item" data-hover="Videography">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/5.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">Video</li>
+
+                                    <li class="sv_cat">Editing</li>
+
+                                    <li class="sv_cat">Motion</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Videography">Videography</h3>
+                                    <p class="mb-0">I craft polished video content with animations, and visual effects.</p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col_span_2">
+                        <div class="sv_item" data-hover="Creative Direction">
+                            <div class="sv_bg"></div>
+                            <img class="sv_bg_img" src="./assets/img/services/6.webp" alt="" loading="lazy" decoding="async" />
+                            <div class="sv_content">
+                                <ul class="sv_cats">
+                                    <li class="sv_cat">Direction</li>
+
+                                    <li class="sv_cat">Strategy</li>
+
+                                    <li class="sv_cat">Creative</li>
+                                </ul>
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Creative Direction">Creative Direction</h3>
+                                    <p class="mb-0">
+                                        I help shape creative concepts, visual systems, and design strategies that align with your brand
+                                        vision and objectives.
+                                    </p>
+                                </div>
+                            </div>
+                            <a href="#" class="sv_btn">
+                                <i class="ph ph-arrow-up-right"></i>
+                                <i class="ph ph-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- GRID END -->
+
+                <!-- SPECIAL GRID START -->
+                <div class="row mt-0 g-2">
+                    <div class="col-lg-3">
+                        <div class="sv_item">
+                            <div class="sv_bg"></div>
+
+                            <div class="sv_content">
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Clarity">Clarity</h3>
+                                    <p class="mb-0">Transforming complex ideas into simple visuals.</p>
+                                </div>
+                            </div>
+                            <span class="sv_icon">
+                                <i class="ph ph-bug-droid"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="sv_item">
+                            <div class="sv_bg"></div>
+
+                            <div class="sv_content">
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Impact">Impact</h3>
+                                    <p class="mb-0">Creating moments that demand attention.</p>
+                                </div>
+                            </div>
+                            <span class="sv_icon">
+                                <i class="ph ph-barricade"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="sv_item">
+                            <div class="sv_bg"></div>
+
+                            <div class="sv_content">
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Focus">Focus</h3>
+                                    <p class="mb-0">Dedication to pixel-perfect execution at every stage.</p>
+                                </div>
+                            </div>
+                            <span class="sv_icon">
+                                <i class="ph ph-chart-donut"></i>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3">
+                        <div class="sv_item">
+                            <div class="sv_bg"></div>
+
+                            <div class="sv_content">
+                                <div class="d-flex sv_text_container">
+                                    <h3 data-text="Tactic">Tactic</h3>
+                                    <p class="mb-0">Working closely with you to realize your full vision.</p>
+                                </div>
+                            </div>
+                            <span class="sv_icon">
+                                <i class="ph ph-certificate"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <!-- SPECIAL GRID END -->
+            </div>
+        </div>
+        <!-- ======================================================================= -->
+        <!--                              SERVICES END                               -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                            PARALLAX START                               -->
+        <!-- ======================================================================= -->
+        <section class="parallax py-24 d-flex align-items-center">
+            <div class="prx_img">
+                <div class="prx_img_outer">
+                    <img src="./assets/img/bg/2.webp" alt="" loading="lazy" decoding="async" />
+                </div>
+            </div>
+            <div class="container-fluid d-flex flex-column">
+                <div class="row align-items-end">
+                    <div class="col-lg-8">
+                        <p class="text-uppercase fs-5 bdx_lines_animate">(motive)</p>
+                        <h2 class="bdx_big_title mb-4 lh-1 bdx_lines_animate" data-delay="0.2">An enduring architecture.</h2>
+                        <p class="fs-4 para_sub w-75 mb-0 bdx_lines_animate" data-delay="0.4">
+                            I transform static concepts into dynamic visual stories. By blending fluid motion with precise design, I
+                            craft digital experiences that engage, captivate, and leave a lasting impression.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 offset-lg-1 align-items-end flex-column text-end d-none d-lg-flex">
+                        <img src="./assets/img/bg/3.webp" alt="" class="img_prx_small" loading="lazy" decoding="async" />
+                        <p class="mb-0">
+                            My approach combines technical rigor with creative exploration, ensuring every frame serves a purpose and
+                            elevates your brand's unique narrative.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-12 prx_gal_container bdx_marquee_container justify-content-center align-items-center">
+                    <div class="bdx_track d-flex">
+                        <div class="bdx_marquee d-flex">
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/1.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/2.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/3.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/5.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/6.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <img src="./assets/img/client/7.webp" alt="" class="prx_gallery_img" loading="lazy" decoding="async" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======================================================================= -->
+        <!--                             PARALLAX END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                              SKILLS START                               -->
+        <!-- ======================================================================= -->
+        <section class="skills py-24">
+            <div class="container-fluid">
+                <!-- TITLE START -->
+                <div class="row align-items-end mb-12">
+                    <div class="col-lg-8">
+                        <p class="text-uppercase fs-5 bdx_lines_animate">(expertise)</p>
+                        <h2 class="bdx_big_title lh-1 mb-0 bdx_lines_animate" data-delay="0.3">Creative toolkit.</h2>
+                    </div>
+                    <div class="col-lg-4 text-end d-flex flex-lg-column flex-column-reverse overflow-hidden">
+                        <div
+                            class="d-flex justify-content-lg-end gap-2 bdx-animate-reveal mb-lg-4"
+                            data-delay="1"
+                            data-bdx-animation="swipe-right"
+                        >
+                            <svg class="small_title_svg" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                                />
+                            </svg>
+                            <img src="./assets/img/bg/8.webp" alt="" class="small_title_img" loading="lazy" decoding="async" />
+                        </div>
+                        <p class="fs-4 mb-0 bdx_lines_animate bdx_sub" data-delay="0.6">
+                            Leveraging professional design, animation, and production tools to craft compelling visual experiences
+                            across digital platforms.
+                        </p>
+                    </div>
+                </div>
+                <!-- TITLE END -->
+            </div>
+
+            <div class="skills_container">
+                <div class="container-fluid">
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/8.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(01)</p>
+                            <h3 class="mb-0">Adobe After Effects</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">Industry-standard software for motion graphics, animation, and visual effects.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/9.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(02)</p>
+                            <h3 class="mb-0">Figma</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">Collaborative design platform for UI/UX, prototyping, and design systems.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/10.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(03)</p>
+                            <h3 class="mb-0">Blender</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">Powerful 3D creation suite for modeling, animation, and rendering.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/11.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(04)</p>
+                            <h3 class="mb-0">Sony Alpha Camera</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">Professional photography and videography equipment for high-quality visual production.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/12.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(05)</p>
+                            <h3 class="mb-0">Wacom Pen Display</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">Precision drawing and illustration hardware for digital art and design workflows.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+
+                    <!-- SKILLS ITEM START -->
+                    <div class="skill_item" data-video="./assets/video/13.mp4">
+                        <div class="skill_title d-flex gap-1">
+                            <p>(06)</p>
+                            <h3 class="mb-0">MacBook Pro Workstation</h3>
+                        </div>
+                        <div class="skill_detail">
+                            <p class="mb-0">High-performance creative workstation optimized for motion design and video production.</p>
+                        </div>
+                    </div>
+                    <!-- SKILLS ITEM END -->
+                </div>
+            </div>
+            <div class="bdx_hover_video_container">
+                <div class="bdx_hover_video_inner"></div>
+            </div>
+        </section>
+        <!-- ======================================================================= -->
+        <!--                               SKILLS END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                               STATS START                               -->
+        <!-- ======================================================================= -->
+        <section class="stats pb-24 bg_dark_secondary">
+            <div class="container-fluid">
+                <!-- TITLE -->
+                <div class="row align-items-center">
+                    <div class="col-lg-2">
+                        <p class="text-uppercase fs-5 mb-0 bdx_subtitle">(Stats)</p>
+                    </div>
+                    <div class="col-lg-8">
+                        <p class="d-inline stats_author">[ Alex Boedoxol ]</p>
+                        <p class="fs-2 lh-1 mb-4 d-inline ps-12 stats_text">
+                            Crafting immersive motion experiences that elevate
+                            <img src="./assets/img/bg/5.webp" alt="" class="img_text" loading="lazy" decoding="async" />
+                            brands, from
+                            <img src="./assets/img/bg/6.webp" alt="" class="img_text" loading="lazy" decoding="async" />
+                            concept to final render.
+                        </p>
+                    </div>
+                    <div class="col-lg-2 d-flex justify-content-lg-end justify-content-center">
+                        <i class="ph ph-asterisk-simple fs-1 icon_stats"></i>
+                    </div>
+                </div>
+                <!-- TITLE END -->
+
+                <!-- STATS -->
+                <div class="row mt-12">
+                    <div class="col-lg-10 offset-lg-2">
+                        <div class="row row_animate">
+                            <div class="col-lg-3 animate_col stats_col">
+                                <h3 class="fs-2">
+                                    <span class="stats_counter" data-target="45"></span>
+                                    +
+                                </h3>
+                                <p>Projects Delivered</p>
+                            </div>
+                            <div class="col-lg-3 animate_col stats_col">
+                                <h3 class="fs-2">
+                                    <span class="stats_counter" data-target="99.9"></span>
+                                    %
+                                </h3>
+                                <p>Client Satisfaction</p>
+                            </div>
+                            <div class="col-lg-3 animate_col stats_col">
+                                <h3 class="fs-2">
+                                    <span class="stats_counter" data-target="215"></span>
+                                    +
+                                </h3>
+                                <p>Motion Days Rendered</p>
+                            </div>
+                            <div class="col-lg-3 animate_col stats_col">
+                                <h3 class="fs-2">
+                                    <span class="stats_counter" data-target="80"></span>
+                                    %
+                                </h3>
+                                <p>Technical Proficiency</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- STATS END -->
+
+                <!-- MARQUEE -->
+                <div class="stats_img_container bdx_marquee_container mt-12" data-duration="20">
+                    <div class="bdx_track d-flex">
+                        <div class="bdx_marquee d-flex">
+                            <div class="bdx_marquee_item" data-hover="Motion Graphics">
+                                <img src="./assets/img/marquee/1.webp" alt="" class="stats_img" loading="lazy" decoding="async" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>Motion Graphics</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                            <div class="bdx_marquee_item" data-hover="UI/UX Design">
+                                <img src="./assets/img/marquee/2.webp" alt="" class="stats_img" loading="lazy" decoding="async" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>UI/UX Design</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                            <div class="bdx_marquee_item" data-hover="Branding & Identity">
+                                <img src="./assets/img/marquee/3.webp" alt="" class="stats_img" loading="lazy" decoding="async" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>Branding & Identity</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                            <div class="bdx_marquee_item" data-hover="3d Animation">
+                                <img src="./assets/img/marquee/4.webp" alt="" class="stats_img" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>3D Animation</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                            <div class="bdx_marquee_item" data-hover="Stop-Motion">
+                                <img src="./assets/img/marquee/5.webp" alt="" class="stats_img" loading="lazy" decoding="async" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>Stop-Motion</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                            <div class="bdx_marquee_item" data-hover="Advertising">
+                                <img src="./assets/img/marquee/6.webp" alt="" class="stats_img" loading="lazy" decoding="async" />
+                                <div class="bdx_marquee_text text-uppercase d-flex align-items-center justify-content-between fs-5">
+                                    <p>Advertising</p>
+                                    <i class="ph ph-plus"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- MARQUEE END -->
+            </div>
+        </section>
+        <!-- ======================================================================= -->
+        <!--                                STATS END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                               QUOTE START                               -->
+        <!-- ======================================================================= -->
+        <section class="parallax py-24 d-flex align-items-center">
+            <div class="prx_img">
+                <div class="prx_img_outer">
+                    <img src="./assets/img/bg/4.webp" alt="" loading="lazy" decoding="async" />
+                </div>
+            </div>
+            <div class="container-fluid d-flex flex-column">
+                <div class="row align-items-end">
+                    <div class="col-lg-8">
+                        <p class="text-uppercase fs-5 bdx_lines_animate">(Design Philosophy)</p>
+                        <h2 class="bdx_big_title mb-4 lh-1 bdx_lines_animate" data-delay="0.2">Form in fluid motion.</h2>
+                        <p class="para_sub fs-4 w-75 mb-0 bdx_lines_animate" data-delay="0.4">
+                            I translate static ideas into dynamic visual narratives. Through fluid motion and pixel-perfect design, I
+                            engineer experiences that engage and resonate.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 offset-lg-1 align-items-end d-none d-lg-flex flex-column text-end">
+                        <img src="./assets/img/bg/7.webp" alt="" class="img_prx_small" loading="lazy" decoding="async" />
+                        <p class="mb-0">
+                            My process merges technical mastery with boundless visual curiosity, ensuring every element advances the
+                            core story.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="d-flex mt-12 bdx_text_marquee bdx_marquee_container overflow-hidden">
+                    <div class="bdx_track d-flex">
+                        <div class="bdx_marquee d-flex">
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">UI/UX Flow</p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">Motion Design</p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">Brand Identity</p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">Character Animation</p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">Visual Storytelling</p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text"><i class="ph ph-asterisk"></i></p>
+                            </div>
+                            <div class="bdx_marquee_item">
+                                <p class="motion_text">Editorial Motion</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======================================================================= -->
+        <!--                                QUOTE END                                -->
+        <!-- ======================================================================= -->
+
+        <!-- ======================================================================= -->
+        <!--                               BLOG START                                -->
+        <!-- ======================================================================= -->
+        <div class="section blog py-24 bg_dark_secondary position-relative z-1">
+            <div class="container-fluid">
+                <!-- TITLE START -->
+                <div class="row align-items-end mb-12">
+                    <div class="col-lg-8">
+                        <p class="text-uppercase fs-5 bdx_lines_animate">(Journal)</p>
+                        <h2 class="bdx_big_title lh-1 mb-0 bdx_lines_animate" data-delay="0.3">The curated logbook.</h2>
+                    </div>
+                    <div class="col-lg-4 text-end d-flex flex-lg-column flex-column-reverse overflow-hidden">
+                        <div
+                            class="d-flex justify-content-lg-end gap-2 bdx-animate-reveal mb-lg-4"
+                            data-delay="1"
+                            data-bdx-animation="swipe-right"
+                        >
+                            <svg class="small_title_svg" viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                                />
+                            </svg>
+                            <img src="./assets/img/bg/8.webp" alt="" class="small_title_img" />
+                        </div>
+                        <p class="fs-4 mb-0 bdx_lines_animate bdx_sub" data-delay="0.6">
+                            Documenting the latest in motion design, visual art, and technical explorations.
+                        </p>
+                    </div>
+                </div>
+                <!-- TITLE END -->
+
+                <!-- BLOG LIST START -->
+                <div class="overflow-hidden blog_list">
+                    <div class="row g-lg-8 g-4 row_animate">
+                        <!-- POST START -->
+                        <article class="col-lg-6 overflow-hidden">
+                            <a class="blog_item animate_col" href="single-blog.html" data-hover="My motion design process.">
+                                <div class="blog_img">
+                                    <img src="./assets/img/blog/1.webp" alt="" />
+                                </div>
+                                <div class="blog_content">
+                                    <h3 data-text="My motion design process.">My motion design process.</h3>
+                                    <p>
+                                        A behind-the-scenes look at my workflow, from initial concept sketches to final animation
+                                        delivery.
+                                    </p>
+                                </div>
+                                <ul class="blog_meta">
+                                    <li>
+                                        <i class="ph ph-user"></i>
+                                        Alex Carter
+                                    </li>
+                                    <li>
+                                        <i class="ph ph-calendar"></i>
+                                        2026-06-12
+                                    </li>
+                                </ul>
+                                <ul class="blog_cat">
+                                    <li>Process</li>
+
+                                    <li>Motion Design</li>
+                                </ul>
+                            </a>
+                        </article>
+                        <!-- POST END -->
+
+                        <!-- POST START -->
+                        <article class="col-lg-6 overflow-hidden">
+                            <a class="blog_item animate_col" href="single-blog.html" data-hover="Top motion design trends.">
+                                <div class="blog_img">
+                                    <img src="./assets/img/blog/2.webp" alt="" />
+                                </div>
+                                <div class="blog_content">
+                                    <h3 data-text="Top motion design trends.">Top motion design trends.</h3>
+                                    <p>
+                                        Exploring the animation styles, transitions, and visual techniques shaping modern motion
+                                        graphics.
+                                    </p>
+                                </div>
+                                <ul class="blog_meta">
+                                    <li>
+                                        <i class="ph ph-user"></i>
+                                        Jordan Lee
+                                    </li>
+                                    <li>
+                                        <i class="ph ph-calendar"></i>
+                                        2026-05-28
+                                    </li>
+                                </ul>
+                                <ul class="blog_cat">
+                                    <li>Trends</li>
+
+                                    <li>Inspiration</li>
+                                </ul>
+                            </a>
+                        </article>
+                        <!-- POST END -->
+
+                        <!-- POST START -->
+                        <article class="col-lg-6 overflow-hidden">
+                            <a class="blog_item animate_col" href="single-blog.html" data-hover="Client project breakdown.">
+                                <div class="blog_img">
+                                    <img src="./assets/img/blog/3.webp" alt="" />
+                                </div>
+                                <div class="blog_content">
+                                    <h3 data-text="Client project breakdown.">Client project breakdown.</h3>
+                                    <p>
+                                        A detailed case study showing how I approached a motion design project and solved creative
+                                        challenges.
+                                    </p>
+                                </div>
+                                <ul class="blog_meta">
+                                    <li>
+                                        <i class="ph ph-user"></i>
+                                        Morgan Blake
+                                    </li>
+                                    <li>
+                                        <i class="ph ph-calendar"></i>
+                                        2026-05-15
+                                    </li>
+                                </ul>
+                                <ul class="blog_cat">
+                                    <li>Case Study</li>
+
+                                    <li>Client Work</li>
+                                </ul>
+                            </a>
+                        </article>
+                        <!-- POST END -->
+
+                        <!-- POST START -->
+                        <article class="col-lg-6 overflow-hidden">
+                            <a class="blog_item animate_col" href="single-blog.html" data-hover="The power of storytelling.">
+                                <div class="blog_img">
+                                    <img src="./assets/img/blog/4.webp" alt="" />
+                                </div>
+                                <div class="blog_content">
+                                    <h3 data-text="The power of storytelling.">The power of storytelling.</h3>
+                                    <p>
+                                        Motion graphics are more than movement—here's how storytelling creates memorable visual
+                                        experiences.
+                                    </p>
+                                </div>
+                                <ul class="blog_meta">
+                                    <li>
+                                        <i class="ph ph-user"></i>
+                                        Taylor Reed
+                                    </li>
+                                    <li>
+                                        <i class="ph ph-calendar"></i>
+                                        2026-04-30
+                                    </li>
+                                </ul>
+                                <ul class="blog_cat">
+                                    <li>Storytelling</li>
+
+                                    <li>Design</li>
+                                </ul>
+                            </a>
+                        </article>
+                        <!-- POST END -->
+                    </div>
+                </div>
+                <!-- BLOG LIST END -->
+            </div>
+        </div>
+        <!-- ======================================================================= -->
+        <!--                                BLOG END                                 -->
+        <!-- ======================================================================= -->
+    </div>
+    <!-- ======================================================================= -->
+    <!--                           MAIN WRAPPER END                              -->
+    <!-- ======================================================================= -->
+
+    <!-- ======================================================================= -->
+    <!--                             PRELOADER START                             -->
+    <!-- ======================================================================= -->
+
+    <div class="bdx_preloader text-center align-items-center justify-content-center flex-column text-center">
+        <div class="d-flex w-100 align-items-center justify-content-center vh-100 bdx_preloader_container">
+            <div class="bdx_preloader_img">
+                <img src="./assets/img/loader/1.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/2.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/3.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/4.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/5.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/6.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/7.webp" alt="" loading="lazy" decoding="async" />
+                <img src="./assets/img/loader/8.webp" alt="" loading="lazy" decoding="async" />
+            </div>
+            <!-- /.bdx_preloader_img -->
+            <div class="preloader_title">Boedoxol&reg;</div>
+            <!-- /.preloader_title -->
+            <p class="preloader_text">Creative + Motion + Design</p>
+            <!-- /.preloader_text -->
+        </div>
+        <!-- /.d-flex flex-column -->
     </div>
 
+    <div class="bdx_preloader_minimal">
+        <div class="preloader_title">
+            <svg viewBox="0 0 380 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M333 0C333 79 269 143 190 143V0H143C143 79 79 143 0 143V190H143C143 269 79 333 0 333V380H380V0H333ZM333 190C333 269 269 333 190 333V190H333Z"
+                />
+            </svg>
+            <span>Boedoxol&reg;</span>
+        </div>
+
+        <div class="audio_bars">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+
+    <div class="bdx_page_transition"></div>
+    <!-- ======================================================================= -->
+    <!--                              PRELOADER END                              -->
+    <!-- ======================================================================= -->
+    
     {% include footer.html %}
 
   </body>

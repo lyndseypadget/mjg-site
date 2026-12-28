@@ -13,13 +13,13 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: alliepadget.com
+title: MILES JAMES GUITAR
 
 # This is the place to set up the contact form recipient
 # email: your-email@example.com
 
 description: > # this means to ignore newlines until "baseurl:"
-  Allie Padget is a dedicated student and worker with a strong interest in floriculture.
+  Miles James is a professional guitarist centrally located in the United States.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: jekyllrb
@@ -56,8 +56,13 @@ defaults:
 paginate: 4
 paginate_path: "/blog/page/:num"
 
-stylesheets:
-  - /assets/css/custom.css
+# stylesheets:
+#   - /assets/css/bootstrap.css
+#   - /assets/css/plyr.css
+#   - /assets/css/phosphor.min.css
+#   - /assets/css/glightbox.min.css
+#   - /assets/css/style.css
+
 
 # This is the place to set up the commenting system
 # disqus:

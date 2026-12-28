@@ -1,14 +1,51 @@
-<div class="full no-padding dark">
-  <div class="four spacing"></div>
-  <div id="footer" class='centered-text'>
-    <div class='row'>
-      <div class='large-12 columns'>
-        <h4>©{{site.time | date: "%Y" }} Allie Padget. All rights reserved.</h4>
-      </div>
+<!-- ======================================================================= -->
+<!--                              FOOTER START                               -->
+<!-- ======================================================================= -->
+<!-- custom cursor -->
+<div class="bdx_cursor"></div>
+
+<!-- ======================================================================= -->
+<!--                              FOOTER START                               -->
+<!-- ======================================================================= -->
+<footer class="py-12 bg_dark_secondary position-relative footer">
+    <div class="footer_bg"></div>
+    <div class="container-fluid position-relative z-1">
+        <div class="row align-items-center mb-4 justify-content-between">
+            <div class="col-lg-8">
+                <h2 class="bdx_big_title mb-0 lh-1">MILES JAMES</h2>
+            </div>
+            <div class="col-lg-4">
+                <p class="fs-4 text-end mb-0 footer_desc">
+                    Professional Guitarist
+                </p>
+            </div>
+            <div class="footer_social">
+                <ul class="footer_social_list">
+                    <li>
+                        <a href="#">
+                            <span class="footer_sc_text" data-text="youtube">youtube</span>
+                            <i class="ph ph-youtube-logo"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer_meta_container d-flex align-items-end justify-content-between">
+            <div class="footer_meta">
+                <!-- <p class="mb-0 fs-4">+ (621) 110-982</p> -->
+                <a href="#" class="fs-2 footer_email" data-text="hello@milesjamesguitar.com" data-hover="Contact Miles">hello@milesjamesguitar.com</a>
+            </div>
+            
+        </div>
+
+        <!-- copyright -->
+        <div class="d-flex align-items-center justify-content-between footer_copy">
+            <p class="mb-0">©{{site.time | date: "%Y" }} Miles James. All rights reserved.</p>
+        </div>
     </div>
-  </div>
-  <div class="four spacing"></div>
-</div>
+</footer>
+
 
 {% for path in site.data.assets.js %}    
 
@@ -20,3 +57,6 @@
 
   <script src="{{ src }}" type="text/javascript"></script>
 {% endfor %}
+
+
+  
