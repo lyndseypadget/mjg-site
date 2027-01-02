@@ -115,7 +115,7 @@ a {
 /*                               VARIABLE STYLES                              */
 /* ========================================================================== */
 :root {
-  --bdx-heading-font: "Refurbished", "Google Sans Flex", sans-serif;
+  --bdx-heading-font: "Urbantype", "Google Sans Flex", sans-serif;
   --bdx-text-font: "Vend Sans", sans-serif;
   --bdx-accent-color: #80bf4d;
   --bdx-light-primary: #fbf8dc;

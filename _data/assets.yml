@@ -2,6 +2,8 @@ css:
   - /assets/css/bootstrap.css
   - /assets/css/plyr.css
   - /assets/css/refurbished.min.css
+  - /assets/css/boston.min.css
+  - /assets/css/urbantype.min.css
   - /assets/css/glightbox.min.css
   - /assets/css/plugins.css
   - /assets/css/mjg-style.css
